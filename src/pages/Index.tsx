@@ -1115,7 +1115,7 @@ const Index = () => {
         </section>
 
         {/* Sections */}
-        <PackSection />
+        {/* <PackSection /> */}
         <HuntSection />
         <DenSection />
         <TerritorySection />
